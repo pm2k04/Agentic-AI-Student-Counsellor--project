@@ -1,0 +1,85 @@
+/* Background */
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* App container */
+.app-container {
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  background: rgba(255,255,255,0.05);
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Chat container */
+.chat-container {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+/* Chat input */
+.chat-input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 10px;
+}
+
+/* Button */
+.btn-custom {
+  background: linear-gradient(45deg, #06b6d4, #3b82f6);
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 8px;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.btn-custom:hover {
+  transform: scale(1.05);
+}
+
+/* Course card */
+.course-card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 12px;
+  padding: 20px;
+  margin: 10px;
+  transition: 0.3s;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255,255,255,0.1);
+}
+
+/* Payment button */
+.pay-btn {
+  background: linear-gradient(45deg, #22c55e, #16a34a);
+  border: none;
+  padding: 8px 15px;
+  color: white;
+  border-radius: 8px;
+}
+
+/* Chat response */
+.chat-response {
+  background: rgba(59,130,246,0.2);
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
